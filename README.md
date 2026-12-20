@@ -1,5 +1,8 @@
 # BookStation - ร้านหนังสือออนไลน์
 
+## 🌐 Live Demo
+- **หน้าร้านค้า:** https://bookstation.infinityfreeapp.com/
+
 เว็บแอปพลิเคชันร้านหนังสือออนไลน์ พัฒนาด้วย **PHP**, **MySQL**, **Tailwind CSS** และ **PHPMailer**
 
 ## ฟีเจอร์หลัก
