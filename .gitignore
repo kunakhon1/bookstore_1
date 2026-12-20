@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment / local secret configs
+.env
+mail_config.php
+
+# Archives & backups
+*.rar
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
